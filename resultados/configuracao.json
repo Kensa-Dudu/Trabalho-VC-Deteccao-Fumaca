@@ -1,0 +1,43 @@
+{
+  "config": {
+    "H_MIN": 0,
+    "H_MAX": 179,
+    "S_MIN": 0,
+    "S_MAX": 105,
+    "V_MIN": 55,
+    "V_MAX": 245,
+    "BLUR_KERNEL": 5,
+    "MORPH_KERNEL_SIZE": 5,
+    "OPEN_ITERATIONS": 1,
+    "CLOSE_ITERATIONS": 2,
+    "DILATE_ITERATIONS": 1,
+    "BG_HISTORY": 300,
+    "VAR_THRESHOLD": 25,
+    "DETECT_SHADOWS": true,
+    "MOG2_LEARNING_RATE": 0.002,
+    "MOG2_SHADOW_AS_FOREGROUND": true,
+    "DESAT_MIN": 12,
+    "DESAT_GRAY_BG": -1,
+    "MIN_CONTOUR_AREA": 250,
+    "MAX_CONTOUR_AREA": null,
+    "TEMPORAL_WINDOW": 12,
+    "MIN_PERSISTENCE_FRAMES": 7,
+    "GRID_ROWS": 12,
+    "GRID_COLS": 16,
+    "CELL_OCCUPANCY_THRESHOLD": 0.12,
+    "PROCESS_EVERY_N_FRAMES": 1,
+    "MAX_WIDTH": 480,
+    "OUTPUT_FPS": null,
+    "SAVE_OUTPUT_VIDEOS": false,
+    "SHOW_PROGRESS_EVERY": 100
+  },
+  "seed": 42,
+  "target_fps": 5.0,
+  "warmup_seconds": 1.0,
+  "thresholds": {
+    "HSV": 0.75,
+    "HSV + MOG2": 0.5,
+    "HSV + MOG2 + temporal": 0.5
+  },
+  "common_threshold": 0.05
+}
