@@ -34,7 +34,7 @@ Demonstrações produzidas pela equipe, com exemplos do desenvolvimento: [vídeo
 
 ## Como executar
 
-Recomenda-se Google Colab em CPU. Abra `notebooks/deteccao_fumaca.ipynb` no Colab (Arquivo → Fazer upload de notebook). Dependências: Python 3, OpenCV, NumPy, pandas, Matplotlib, tqdm, IPython e FFmpeg (com ffprobe e libx264).
+Recomenda-se Google Colab em CPU. Abra `deteccao_fumaca-Eduardo-Pedro-Joao.ipynb` no Colab (Arquivo → Fazer upload de notebook). Dependências: Python 3, OpenCV, NumPy, pandas, Matplotlib, tqdm, IPython e FFmpeg (com ffprobe e libx264).
 
 - As bibliotecas normalmente estão presentes no Colab. Caso necessário: `pip install -r requirements.txt`. FFmpeg precisa estar instalado separadamente no ambiente.
 - Baixe **smoke_videos.1407.zip** (197,6 MB) da [página oficial do FIRESENSE](https://zenodo.org/records/836749). O notebook tenta baixar automaticamente. Se o Zenodo retornar HTTP 403, use o navegador para baixar o ZIP e envie-o diretamente para `/content` na aba Arquivos do Colab, ou informe o caminho em `LOCAL_ZIP`. Não extraia manualmente.
@@ -51,7 +51,7 @@ Os CSV, gráficos e vídeos já produzidos na execução real da equipe estão e
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── notebooks/deteccao_fumaca.ipynb
+├── deteccao_fumaca-Eduardo-Pedro-Joao.ipynb
 ├── docs/
 │   ├── fundamentacao.md
 │   └── resultados_e_conclusao.md
