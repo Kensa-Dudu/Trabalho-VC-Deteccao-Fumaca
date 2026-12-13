@@ -43,7 +43,7 @@ Recomenda-se Google Colab em CPU. Abra `deteccao_fumaca-Eduardo-Pedro-Joao.ipynb
 - Na seção 5, habilite `RUN_TEST=True` e execute para reproduzir o teste final. Na seção 6, habilite `RUN_DEMO=True` e execute para gerar os dois painéis demonstrativos. Na seção 7, habilite `EXPORT=True` para exportar os resultados.
 - Se o ambiente reiniciar, execute as células de configuração novamente; os arquivos temporários do Colab podem ser perdidos.
 
-Os CSV, gráficos e vídeos já produzidos na execução real da equipe estão em `resultados/`. Os tempos podem variar conforme o ambiente. O notebook incluído é uma cópia de reprodução do código, sem as saídas originais incorporadas; o código permite repetir o experimento.
+Os CSV, gráficos e vídeos já produzidos na execução real da equipe estão em `resultados/`. Os tempos podem variar conforme o ambiente. O notebook incluído contém a implementação completa, a fundamentação teórica, os resultados experimentais, os gráficos e os vídeos demonstrativos. O código permite reproduzir os experimentos realizados.
 
 ## Estrutura
 
